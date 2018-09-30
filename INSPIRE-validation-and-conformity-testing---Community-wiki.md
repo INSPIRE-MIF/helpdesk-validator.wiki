@@ -1,5 +1,3 @@
-# INSPIRE validation and conformity testing - Community wiki
-
 This community space aims to collect, discuss and resolve issues and suggestions related to the common [INSPIRE validator](http://inspire-sandbox.jrc.ec.europa.eu/validator/) and the INSPIRE Abstract and Executable Test Suites (ATS and ETS), following this workflow:
 
 1. You can use the issue tracker to
