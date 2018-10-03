@@ -12,4 +12,6 @@ The space currently includes abstract and executable test suites for
 
 See the [Roadmap](../wiki/Roadmap) for the planned future developments of additional test suites and bug fixes.
 
+On [this page](../wiki/Useful-material) we collect additional information, tutorials, guidance etc. on developing test suites that you may find useful.
+
 
