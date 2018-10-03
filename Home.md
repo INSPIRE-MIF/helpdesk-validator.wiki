@@ -1,4 +1,6 @@
-Welcome to the INSPIRE validation Github space. This space is used for developing and maintaining the Abstract and Executatble Test Suites for the INSPIRE Technical Guidelines, under the umbrella of the MIG. This space also serves for collecting [your feedback and proposals](../Your-feedback).
+Welcome to the INSPIRE validation Github space. This space is used for developing and maintaining the Abstract and Executatble Test Suites (ATS and ETS) for the INSPIRE Technical Guidelines, under the umbrella of the MIG. 
+
+This space also serves for collecting [your feedback and proposals](../Your-feedback) on ATS, ETS and the underlying test framework (ETF).
 
 The space currently includes abstract and executable test suites for 
 
