@@ -1,4 +1,4 @@
-**There are currently issues with the instance at http://inspire-sandbox.jrc.ec.europa.eu/etf-webapp/ and the server is currently down.**
+**There are currently having issues with the instance at http://inspire-sandbox.jrc.ec.europa.eu/etf-webapp/ and the server is currently down.**
 
 **We are working on the issue and are apologising for the inconvenience.**
 
