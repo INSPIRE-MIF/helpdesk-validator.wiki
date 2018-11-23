@@ -1,3 +1,9 @@
+**There are currently issues with the instance at http://inspire-sandbox.jrc.ec.europa.eu/etf-webapp/ and the server is currently down.**
+
+**We are working on the issue and are apologising for the inconvenience.**
+
+***
+
 This community space aims to collect, discuss and resolve issues and suggestions related to the common [INSPIRE validator](http://inspire-sandbox.jrc.ec.europa.eu/validator/) and the INSPIRE Abstract and Executable Test Suites (ATS and ETS), following this workflow:
 
 1. You can use the issue tracker to
