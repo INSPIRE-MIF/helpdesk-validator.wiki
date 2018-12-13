@@ -10,7 +10,7 @@ The space currently includes abstract and executable test suites for
 - cross-cutting requirements for data sets related to any INSPIRE theme, and
 - specific tests for data sets related to Annex I themes (Addresses, Administrative units, Cadastral parcels, Coordinate reference systems, Geographical grid systems, Geographical names, Hydrography, Protected sites, Transport networks).
 
-See the [Roadmap](../wiki/Roadmap) for the planned future developments of additional test suites and bug fixes.
+See the [roadmap](../../blob/master/roadmap.md) for the current features and future development/release plans for the ATS & ETS development and the [INSPIRE Reference Validator](http://inspire-sandbox.jrc.ec.europa.eu/validator/).
 
 On [this page](../wiki/Useful-material) we collect additional information, tutorials, guidance etc. on developing test suites that you may find useful.
 
