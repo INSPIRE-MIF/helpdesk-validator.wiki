@@ -10,7 +10,7 @@ The space currently includes abstract and executable test suites for
 - cross-cutting requirements for data sets related to any INSPIRE theme, and
 - specific tests for data sets related to Annex I themes (Addresses, Administrative units, Cadastral parcels, Coordinate reference systems, Geographical grid systems, Geographical names, Hydrography, Protected sites, Transport networks).
 
-See the [changelog](changelog.md) and the [release planning](release_planning.md) for the current features and future development/release plans for the ATS & ETS development corresponding to the [Staging instance](http://staging-inspire-validator.eu-west-1.elasticbeanstalk.com/etf-webapp/) and the [Production instance](http://inspire-validator.eu-west-1.elasticbeanstalk.com/etf-webapp/) of the INSPIRE Reference Validator.
+See the [changelog](../changelog.md) and the [release planning](release_planning.md) for the current features and future development/release plans for the ATS & ETS development corresponding to the [Staging instance](http://staging-inspire-validator.eu-west-1.elasticbeanstalk.com/etf-webapp/) and the [Production instance](http://inspire-validator.eu-west-1.elasticbeanstalk.com/etf-webapp/) of the INSPIRE Reference Validator.
 
 On [this page](../wiki/Useful-material) we collect additional information, tutorials, guidance etc. on developing test suites that you may find useful.
 
