@@ -1,4 +1,4 @@
-This community space aims to collect, discuss and resolve issues and suggestions related to the common [INSPIRE validator](http://inspire-sandbox.jrc.ec.europa.eu/validator/) and the INSPIRE Abstract and Executable Test Suites (ATS and ETS), following this workflow:
+This community space aims to collect, discuss and resolve issues and suggestions related to the common [INSPIRE validator](https://inspire.ec.europa.eu/validator/) and the INSPIRE Abstract and Executable Test Suites (ATS and ETS), following this workflow:
 
 1. You can use the issue tracker to
    * [report a problem](https://github.com/inspire-eu-validation/community/issues/new?template=problem.md) with the INSPIRE validator or test results,
