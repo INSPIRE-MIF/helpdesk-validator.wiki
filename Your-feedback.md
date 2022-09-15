@@ -6,7 +6,7 @@ This space aims to collect, discuss and resolve issues and suggestions related t
 2. An initial assessment and classification (triage) will be carried out by the JRC (with support from their contractors).
 3. Resolution of issues:
    * minor issues/bugs will be fixed directly;
-   * issues requiring additional/broader discussion will be moved to the [generic INSPIRE helpdesk](https://github.com/INSPIRE-MIF/helpdesk) and/or one of the thematic issue trackers to discuss change proposals to [INSPIRE schemas](https://github.com/INSPIRE-MIF/application-schemas/issues/), [INSPIRE Technical Guidelines](https://github.com/INSPIRE-MIF/technical-guidelines/issues/) and[INSPIRE UML models](https://github.com/INSPIRE-MIF/uml-models/issues/).
+   * issues requiring additional/broader discussion will be moved to the [generic INSPIRE helpdesk](https://github.com/INSPIRE-MIF/helpdesk) and/or one of the thematic issue trackers to discuss change proposals to [INSPIRE application schemas](https://github.com/INSPIRE-MIF/application-schemas/issues/), [INSPIRE Technical Guidelines](https://github.com/INSPIRE-MIF/technical-guidelines/issues/) and [INSPIRE UML models](https://github.com/INSPIRE-MIF/uml-models/issues/).
 
 The INSPIRE Reference Validator is powered by the open source [ETF software](https://etf-validator.net/). Please report:
 * issues with the ETF using [this issue tracker](https://github.com/etf-validator/etf-webapp/issues). Issues will be addressed by the [ETF Technical Committee](https://github.com/etf-validator/governance/blob/master/TOR/Technical_Committee.adoc).
